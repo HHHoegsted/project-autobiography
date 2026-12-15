@@ -17,4 +17,5 @@ PostgreSQL. Docker Compose will support local development and deployment.
 The project is establishing its development workflow and agentic
 engineering foundation. Application setup and deployment instructions
 will be added as those capabilities are implemented.
+
 Built with curiosity and a little help from AI.
