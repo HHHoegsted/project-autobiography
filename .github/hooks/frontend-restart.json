@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "powershell": "& (Join-Path $env:COPILOT_HOOK_DIR 'scripts/frontend-restart-start.ps1')",
+        "cwd": ".",
+        "timeoutSec": 30
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "powershell": "& (Join-Path $env:COPILOT_HOOK_DIR 'scripts/frontend-restart-stop.ps1')",
+        "cwd": ".",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}

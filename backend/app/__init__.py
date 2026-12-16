@@ -1,0 +1,1 @@
+"""Project Autobiography backend application."""
